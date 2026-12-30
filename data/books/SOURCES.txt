@@ -1,0 +1,18 @@
+Books included in this folder
+
+1. Pharmacology for Nurses, OpenStax, Rice University.
+   File: Pharmacology_for_Nurses_OpenStax.pdf
+   Source: https://assets.openstax.org/oscms-prodcms/media/documents/Pharmacology-WEB.pdf
+   Licence: Creative Commons Attribution NonCommercial ShareAlike 4.0
+   International (CC BY-NC-SA 4.0).
+   Note: images in this copy were compressed to keep the repository size
+   reasonable. The text is unchanged.
+
+2. Anatomy and Physiology, OpenStax, Rice University.
+   File: Anatomy_and_Physiology_OpenStax.txt
+   Source: https://openstax.org/details/books/anatomy-and-physiology
+   Licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
+   Download for free at https://openstax.org/details/books/anatomy-and-physiology
+
+Both books are used as retrieval sources. Chunks retrieved from them are
+shown as sources in chat answers, with the page number for the PDF book.

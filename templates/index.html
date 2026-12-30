@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthSense AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>HealthSense AI</h1>
+      <p>Describe your symptoms and get general health information from indexed notes.</p>
+    </header>
+
+    <section id="chat" class="chat">
+      <div class="msg bot">
+        <p>Hello. Tell me what you are feeling, for example fever since yesterday with body pain.</p>
+      </div>
+    </section>
+
+    <form id="chat-form" class="composer">
+      <input id="message" type="text" placeholder="Type your symptoms here" autocomplete="off" maxlength="1000">
+      <button type="submit">Ask</button>
+    </form>
+
+    <p class="note">General information only. This is not a diagnosis. Please see a doctor for medical advice.</p>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
